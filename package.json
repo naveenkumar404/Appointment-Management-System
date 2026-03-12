@@ -1,0 +1,17 @@
+{
+  "name": "appointment-scheduler",
+  "version": "1.0.0",
+  "description": "Appointment Scheduling System - UPTIQ.AI Project",
+  "scripts": {
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm run install-server && npm run install-client",
+    "start": "cd server && npm start",
+    "build": "cd client && npm run build",
+    "dev-server": "cd server && npm run dev",
+    "dev-client": "cd client && npm start"
+  },
+  "keywords": ["appointment", "scheduling", "calendly", "mern"],
+  "author": "Naveen Kumar",
+  "license": "MIT"
+}

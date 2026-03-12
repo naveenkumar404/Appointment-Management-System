@@ -8,11 +8,11 @@ A comprehensive, enterprise-grade appointment management solution inspired by Ca
 
 ## 🌟 Live Demo
 
-**Live App**: [Your Deployed URL Here]
+**Live App**: [Add your deployed URL here after deployment]
 
 **Demo Credentials:**
-- **User Account**: demo@example.com / demo123
-- **Admin Panel**: admin@admin.com / admin123
+- **User Account**: demo@example.com / demo123 (create after deployment)
+- **Admin Panel**: admin@admin.com / admin123 (created by seedAdmin.js)
 
 ## 📸 Screenshots
 

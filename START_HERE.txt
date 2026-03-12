@@ -1,0 +1,68 @@
+╔═══════════════════════════════════════════════════════════════╗
+║        APPOINTMENT SCHEDULER - DEPLOYMENT GUIDE               ║
+║              UPTIQ.AI Project Submission                      ║
+╚═══════════════════════════════════════════════════════════════╝
+
+⏰ DEADLINE: March 13, 2026, 11:00 PM
+🎯 SUBMIT AT: https://withmattr.ai/careers
+
+═══════════════════════════════════════════════════════════════
+
+📚 ESSENTIAL FILES (Read in Order):
+
+1. ⭐ DEPLOY_NOW.md
+   → Complete step-by-step deployment guide
+   → Start here for deployment!
+
+2. ✅ DEPLOYMENT_CHECKLIST.md
+   → Track your deployment progress
+   → Ensure nothing is missed
+
+3. 🔧 TROUBLESHOOTING.md
+   → Solutions to common issues
+   → Read if you get stuck
+
+4. 📖 README.md
+   → Complete project documentation
+   → Update with your live URL after deployment
+
+═══════════════════════════════════════════════════════════════
+
+🛠️ DEPLOYMENT SCRIPTS:
+
+• prepare-deployment.sh  (Mac/Linux)
+• prepare-deployment.bat (Windows)
+
+Run these to prepare your project for upload.
+
+═══════════════════════════════════════════════════════════════
+
+⚡ QUICK START (30 MINUTES):
+
+1. MongoDB Atlas Setup (10 min)
+   → https://www.mongodb.com/cloud/atlas
+   → Create free cluster
+   → Get connection string
+
+2. Deploy on Mattr (15 min)
+   → https://build.withmattr.ai
+   → Upload project
+   → Set environment variables
+   → Deploy
+
+3. Test & Submit (5 min)
+   → Test your live URL
+   → Submit at https://withmattr.ai/careers
+
+═══════════════════════════════════════════════════════════════
+
+🔑 CREDENTIALS:
+
+Admin: admin@admin.com / admin123
+Demo:  demo@example.com / demo123 (create after deployment)
+
+═══════════════════════════════════════════════════════════════
+
+🎯 NEXT STEP: Open DEPLOY_NOW.md and follow the steps!
+
+Good luck! 🚀
